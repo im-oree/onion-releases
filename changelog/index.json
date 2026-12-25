@@ -1,0 +1,65 @@
+{
+  "format": 1,
+  "releases": [
+    {
+      "version": "25.0.0",
+      "date": "2026-12-25",
+      "title": "The first Onion",
+      "summary": "Onion is a motion graphics and video editing app for Mac and Windows. This is the first release.",
+      "sections": [
+        {
+          "title": "New",
+          "items": [
+            {
+              "title": "Motion and Edit in one app",
+              "text": "Build animations with layers and keyframes, or cut clips on an edit timeline, in the same project."
+            },
+            {
+              "title": "3D layers",
+              "text": "Extruded text, lights, cameras, models, and glass and cinematic materials."
+            },
+            {
+              "title": "Effects and presets",
+              "text": "Glows, distortions, transitions and motion blur, with presets that work the way they do in After Effects."
+            },
+            {
+              "title": "After Effects projects",
+              "text": "Open an .aep file and keep working on it."
+            },
+            {
+              "title": "Tracking and cutouts",
+              "text": "Point, planar and camera tracking, Roto Brush and background removal, all on your own computer."
+            },
+            {
+              "title": "Works with AI agents",
+              "text": "Let Claude or another MCP client build and edit your project with you."
+            },
+            {
+              "title": "Automatic updates",
+              "text": "Onion downloads only the parts that changed. They are in place the next time you open it, and it never closes by itself."
+            },
+            {
+              "title": "Tell us",
+              "text": "Report a bug or send feedback from the Help menu. No account needed."
+            }
+          ]
+        },
+        {
+          "title": "Known issues",
+          "items": [
+            {
+              "text": "The Linux version is not out yet. It comes with a later update."
+            },
+            {
+              "text": "On a Mac you need Apple silicon (M1 or newer). macOS asks you to confirm the first launch: open System Settings, Privacy & Security, then choose Open Anyway."
+            },
+            {
+              "text": "Windows may show a blue notice on the first launch. Choose More info, then Run anyway."
+            }
+          ]
+        }
+      ],
+      "banner": "banner.onp"
+    }
+  ]
+}
