@@ -1,0 +1,39 @@
+name: Join parts
+
+# Big release files arrive in small parts, so a slow connection can send them.
+# This joins the parts of one file, checks it against its checksum, adds it to
+# the release and removes the parts. Started by scripts/release/release.mjs.
+on:
+  workflow_dispatch:
+    inputs:
+      tag: { required: true, type: string }
+      name: { required: true, type: string }
+      sha256: { required: true, type: string }
+      parts: { required: true, type: string }
+
+permissions:
+  contents: write
+
+concurrency: join-${{ inputs.name }}
+
+jobs:
+  join:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+      TAG: ${{ inputs.tag }}
+      NAME: ${{ inputs.name }}
+      SHA: ${{ inputs.sha256 }}
+      PARTS: ${{ inputs.parts }}
+    steps:
+      - run: |
+          set -euo pipefail
+          mkdir parts
+          gh release download "$TAG" --pattern "part-*-$NAME" --dir parts
+          test "$(ls parts | wc -l)" -eq "$PARTS"
+          cat parts/part-*-"$NAME" > "$NAME"
+          echo "$SHA  $NAME" | sha256sum --check --strict
+          gh release upload "$TAG" "$NAME" --clobber
+          for p in $(ls parts); do gh release delete-asset "$TAG" "$p" --yes; done
