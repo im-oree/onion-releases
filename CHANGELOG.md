@@ -3,7 +3,7 @@
 ## 25.0.0: The first Onion
 _2026-12-25_
 
-Onion is a motion graphics and video editing app for Mac and Windows. This is the first release.
+Onion is a motion graphics and video editing app for Mac, Windows and Linux. This is the first release.
 
 ### New
 
@@ -18,6 +18,6 @@ Onion is a motion graphics and video editing app for Mac and Windows. This is th
 
 ### Known issues
 
-- The Linux version is not out yet. It comes with a later update.
-- On a Mac you need Apple silicon (M1 or newer). macOS asks you to confirm the first launch: open System Settings, Privacy & Security, then choose Open Anyway.
+- On a Mac, macOS asks you to confirm the first launch: open System Settings, Privacy & Security, then choose Open Anyway.
+- Making images with AI needs a Mac with Apple silicon (M1 or newer).
 - Windows may show a blue notice on the first launch. Choose More info, then Run anyway.
