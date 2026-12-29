@@ -2,6 +2,25 @@
   "format": 1,
   "releases": [
     {
+      "version": "25.0.0+rev.1",
+      "date": "2026-12-29",
+      "title": "Animation speed fix",
+      "summary": "A quick fix for PCs where everything in Onion moved far too fast.",
+      "sections": [
+        {
+          "title": "Fixed",
+          "items": [
+            {
+              "text": "Animations, transitions and loading spinners no longer race on PCs where Windows has \"Animation effects\" turned off."
+            },
+            {
+              "text": "Effect previews now play at the effect's real speed."
+            }
+          ]
+        }
+      ]
+    },
+    {
       "version": "25.0.0",
       "date": "2026-12-25",
       "title": "The first Onion",

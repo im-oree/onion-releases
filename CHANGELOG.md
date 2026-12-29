@@ -1,5 +1,15 @@
 # Onion changelog
 
+## 25.0.0+rev.1: Animation speed fix
+_2026-12-29_
+
+A quick fix for PCs where everything in Onion moved far too fast.
+
+### Fixed
+
+- Animations, transitions and loading spinners no longer race on PCs where Windows has "Animation effects" turned off.
+- Effect previews now play at the effect's real speed.
+
 ## 25.0.0: The first Onion
 _2026-12-25_
 
