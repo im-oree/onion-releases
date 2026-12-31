@@ -10,6 +10,7 @@ on:
       name: { required: true, type: string }
       sha256: { required: true, type: string }
       parts: { required: true, type: string }
+      base: { required: false, type: string, default: '', description: 'The parts are only what changed since this release' }
 
 permissions:
   contents: write
@@ -27,6 +28,7 @@ jobs:
       NAME: ${{ inputs.name }}
       SHA: ${{ inputs.sha256 }}
       PARTS: ${{ inputs.parts }}
+      BASE: ${{ inputs.base }}
     steps:
       - run: |
           set -euo pipefail
@@ -34,6 +36,11 @@ jobs:
           gh release download "$TAG" --pattern "part-*-$NAME" --dir parts
           test "$(ls parts | wc -l)" -eq "$PARTS"
           cat parts/part-*-"$NAME" > "$NAME"
+          if [ -n "$BASE" ]; then
+            mv "$NAME" change.zst
+            mkdir base && gh release download "$BASE" --pattern "$NAME" --dir base
+            zstd -d -q --long=30 --patch-from="base/$NAME" change.zst -o "$NAME"
+          fi
           echo "$SHA  $NAME" | sha256sum --check --strict
           gh release upload "$TAG" "$NAME" --clobber
           for p in $(ls parts); do gh release delete-asset "$TAG" "$p" --yes; done
