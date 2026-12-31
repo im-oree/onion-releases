@@ -2,6 +2,91 @@
   "format": 1,
   "releases": [
     {
+      "version": "25.0.1",
+      "date": "2026-12-31",
+      "title": "Smoother video, better text",
+      "summary": "Video is rebuilt for speed and exact frames, and text gets a new glow, per-word effects and wiggle.",
+      "sections": [
+        {
+          "title": "New",
+          "items": [
+            {
+              "title": "A new video system",
+              "text": "Dragging through a clip, playing it backwards and speed graphs now show the exact frame, on slower laptops too. It has its own video engine on Mac and Windows."
+            },
+            {
+              "title": "Effects on part of your text",
+              "text": "Put a glow, light sweep or any other effect on only the letters you choose."
+            },
+            {
+              "title": "Wiggle for text",
+              "text": "Make a word shake after it lifts or changes color, and choose when it stops."
+            },
+            {
+              "title": "Styles follow your selection",
+              "text": "Select a few letters and the whole Style tab applies to them, not just color."
+            },
+            {
+              "title": "Reset an effect",
+              "text": "One click puts an effect back to its defaults. Double-click a row to reset only that setting."
+            },
+            {
+              "title": "Hand tool in the Edit timeline",
+              "text": "Drag the timeline to move through it, and the ruler stays in step."
+            }
+          ]
+        },
+        {
+          "title": "Improved",
+          "items": [
+            {
+              "title": "Glow, shadow and stroke on text",
+              "text": "Much more realistic, far faster, and without banding."
+            },
+            {
+              "title": "The same shortcuts in Edit and Motion",
+              "text": "Cut, trim, delete and the rest now work alike in both."
+            },
+            {
+              "title": "Text you edit keeps its styles",
+              "text": "Colors and effects stay on their words when you type around them."
+            },
+            {
+              "title": "Your files stay where they are",
+              "text": "Imported media is linked instead of copied, so projects stay small. Collect Files still gathers everything in one place, and Preferences, Import & Proxies brings back copying."
+            },
+            {
+              "title": "Setup ends on Home",
+              "text": "\"Set it up for me\" no longer opens a project you did not ask for."
+            }
+          ]
+        },
+        {
+          "title": "Fixed",
+          "items": [
+            {
+              "text": "Glow on 3D text no longer covers the letters or stops at the text box, and it stays bright inside precomps."
+            },
+            {
+              "text": "3D text with an effect inside a precomp no longer shows a second, plain copy."
+            },
+            {
+              "text": "Gradients run across the whole text, and underlines line up."
+            },
+            {
+              "text": "Stroke settings reach every letter, and stay when text goes from 3D back to 2D."
+            },
+            {
+              "text": "Undo now works after trimming in Motion."
+            },
+            {
+              "text": "Preferences no longer go back to their defaults on some computers."
+            }
+          ]
+        }
+      ]
+    },
+    {
       "version": "25.0.0+rev.3",
       "date": "2026-12-31",
       "title": "Chroma key fix",
