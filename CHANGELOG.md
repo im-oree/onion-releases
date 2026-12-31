@@ -1,5 +1,16 @@
 # Onion changelog
 
+## 25.0.0+rev.2: Windows error message fix
+_2026-12-31_
+
+Stops the error message that kept coming back on Windows, even with Onion closed.
+
+### Fixed
+
+- Windows no longer shows "A JavaScript error occurred in the main process" every few hours. Onion's own background update check caused it. Your projects were never affected.
+- Updates now arrive on Windows while Onion is closed, as they already did on Mac.
+- Uninstalling Onion on Windows now also removes its background update check.
+
 ## 25.0.0+rev.1: Animation speed fix
 _2026-12-29_
 
