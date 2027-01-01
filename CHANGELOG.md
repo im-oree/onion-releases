@@ -1,5 +1,15 @@
 # Onion changelog
 
+## 25.0.3: Selecting projects works again
+_2027-01-01_
+
+A small update that fixes the home screen for people with many projects.
+
+### Fixed
+
+- Selecting a project no longer makes the sidebar, banner and toolbar disappear when you have many projects.
+- The project list stays in place when you select something.
+
 ## 25.0.2: Smoother playback, faster exports
 _2027-01-01_
 
