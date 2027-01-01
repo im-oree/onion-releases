@@ -2,6 +2,69 @@
   "format": 1,
   "releases": [
     {
+      "version": "25.0.2",
+      "date": "2027-01-01",
+      "title": "Smoother playback, faster exports",
+      "summary": "Clips with Time Remap play far more smoothly, exports are about twice as fast, and editing on the timeline feels lighter.",
+      "sections": [
+        {
+          "title": "New",
+          "items": [
+            {
+              "title": "Drop files from your computer anywhere",
+              "text": "Drag videos, pictures or sound straight onto the timeline or into the Project panel, in Edit and in Motion. The import area turns into a drop area while you drag."
+            },
+            {
+              "title": "Start from a drop",
+              "text": "Drop files on an empty Motion timeline and Onion makes a composition that fits the first one."
+            }
+          ]
+        },
+        {
+          "title": "Improved",
+          "items": [
+            {
+              "title": "Video with Time Remap and Pixel Motion",
+              "text": "Long freezes are gone. What is left is rare and short."
+            },
+            {
+              "title": "No loading signs over your video",
+              "text": "The picture stays clear while Onion catches up."
+            },
+            {
+              "title": "Exports",
+              "text": "Films with video in them export about twice as fast, with every frame exact."
+            },
+            {
+              "title": "Zooming the Edit timeline",
+              "text": "It stays smooth with many clips."
+            },
+            {
+              "title": "Dragging clips",
+              "text": "Clips snap when they are close and let go easily, so moving one in or out between others takes less effort."
+            }
+          ]
+        },
+        {
+          "title": "Fixed",
+          "items": [
+            {
+              "text": "Track mattes now cut 3D solids, shapes and text. The whole layer used to show."
+            },
+            {
+              "text": "Importing a file Onion cannot reach no longer gets stuck."
+            },
+            {
+              "text": "Shortcuts no longer change your timeline while a dialog is open. Escape only closes the dialog."
+            },
+            {
+              "text": "AI agents: making a layer 3D or 2D keeps its position, size, rotation and keyframes."
+            }
+          ]
+        }
+      ]
+    },
+    {
       "version": "25.0.1",
       "date": "2026-12-31",
       "title": "Smoother video, better text",
